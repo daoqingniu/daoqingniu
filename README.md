@@ -43,17 +43,17 @@
 | sum |      |           |           |       0 |
 
 ## The repos I stared (random 10)
-| ID |                          REPO                          | STAREDDATE | LAUGUAGE | LATESTUPDATE |
-|----|--------------------------------------------------------|------------|----------|--------------|
-|  1 | [jaeger](https://github.com/jaegertracing/jaeger)      | 2022-11-29 | Go       | 2026-12-01   |
-|  2 | [kubeedge](https://github.com/kubeedge/kubeedge)       | 2022-11-29 | Go       | 2026-11-29   |
-|  3 | [linux](https://github.com/torvalds/linux)             | 2022-11-29 | C        | 2026-12-01   |
-|  4 | [velero](https://github.com/velero-io/velero)          | 2022-11-29 | Go       | 2026-12-01   |
-|  5 | [etcd](https://github.com/etcd-io/etcd)                | 2022-11-29 | Go       | 2026-12-01   |
-|  6 | [tag-security](https://github.com/cncf/tag-security)   | 2022-11-29 | HTML     | 2026-12-01   |
-|  7 | [containerd](https://github.com/containerd/containerd) | 2022-11-29 | Go       | 2026-12-01   |
-|  8 | [prometheus](https://github.com/prometheus/prometheus) | 2022-11-29 | Go       | 2026-12-01   |
-|  9 | [helm](https://github.com/helm/helm)                   | 2022-11-29 | Go       | 2026-12-01   |
-| 10 | [kubernetes](https://github.com/kubernetes/kubernetes) | 2022-11-29 | Go       | 2026-12-01   |
+| ID |                          REPO                          | STAREDDATE |  LAUGUAGE  | LATESTUPDATE |
+|----|--------------------------------------------------------|------------|------------|--------------|
+|  1 | [velero](https://github.com/velero-io/velero)          | 2022-11-29 | Go         | 2026-12-02   |
+|  2 | [kubeedge](https://github.com/kubeedge/kubeedge)       | 2022-11-29 | Go         | 2026-12-02   |
+|  3 | [linux](https://github.com/torvalds/linux)             | 2022-11-29 | C          | 2026-12-02   |
+|  4 | [daoqingniu](https://github.com/daoqingniu/daoqingniu) | 2022-11-29 | md         | 2026-11-12   |
+|  5 | [istio](https://github.com/istio/istio)                | 2022-11-29 | Go         | 2026-12-02   |
+|  6 | [sandbox](https://github.com/cncf/sandbox)             | 2022-11-29 | JavaScript | 2026-11-28   |
+|  7 | [kubernetes](https://github.com/kubernetes/kubernetes) | 2022-11-29 | Go         | 2026-12-02   |
+|  8 | [etcd](https://github.com/etcd-io/etcd)                | 2022-11-29 | Go         | 2026-12-02   |
+|  9 | [landscape](https://github.com/cncf/landscape)         | 2022-11-29 | md         | 2026-12-01   |
+| 10 | [helm](https://github.com/helm/helm)                   | 2022-11-29 | Go         | 2026-12-02   |
 
 <!--END_SECTION:my_github-->
