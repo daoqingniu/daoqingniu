@@ -43,17 +43,17 @@
 | sum |      |           |           |       0 |
 
 ## The repos I stared (random 10)
-| ID |                              REPO                               | STAREDDATE |  LAUGUAGE  | LATESTUPDATE |
-|----|-----------------------------------------------------------------|------------|------------|--------------|
-|  1 | [helm](https://github.com/helm/helm)                            | 2022-11-29 | Go         | 2026-12-03   |
-|  2 | [envoy](https://github.com/envoyproxy/envoy)                    | 2022-11-29 | C++        | 2026-12-03   |
-|  3 | [containerd](https://github.com/containerd/containerd)          | 2022-11-29 | Go         | 2026-12-03   |
-|  4 | [prometheus](https://github.com/prometheus/prometheus)          | 2022-11-29 | Go         | 2026-12-03   |
-|  5 | [clusterpedia](https://github.com/clusterpedia-io/clusterpedia) | 2022-11-29 | Go         | 2026-11-28   |
-|  6 | [landscape](https://github.com/cncf/landscape)                  | 2022-11-29 | md         | 2026-12-03   |
-|  7 | [cilium](https://github.com/cilium/cilium)                      | 2022-11-29 | Go         | 2026-12-03   |
-|  8 | [daoqingniu](https://github.com/daoqingniu/daoqingniu)          | 2022-11-29 | md         | 2026-11-12   |
-|  9 | [linux](https://github.com/torvalds/linux)                      | 2022-11-29 | C          | 2026-12-03   |
-| 10 | [sandbox](https://github.com/cncf/sandbox)                      | 2022-11-29 | JavaScript | 2026-11-28   |
+| ID |                          REPO                          | STAREDDATE |  LAUGUAGE  | LATESTUPDATE |
+|----|--------------------------------------------------------|------------|------------|--------------|
+|  1 | [etcd](https://github.com/etcd-io/etcd)                | 2022-11-29 | Go         | 2026-12-04   |
+|  2 | [helm](https://github.com/helm/helm)                   | 2022-11-29 | Go         | 2026-12-04   |
+|  3 | [landscape](https://github.com/cncf/landscape)         | 2022-11-29 | md         | 2026-12-03   |
+|  4 | [cilium](https://github.com/cilium/cilium)             | 2022-11-29 | Go         | 2026-12-03   |
+|  5 | [containerd](https://github.com/containerd/containerd) | 2022-11-29 | Go         | 2026-12-04   |
+|  6 | [linux](https://github.com/torvalds/linux)             | 2022-11-29 | C          | 2026-12-04   |
+|  7 | [sandbox](https://github.com/cncf/sandbox)             | 2022-11-29 | JavaScript | 2026-11-28   |
+|  8 | [velero](https://github.com/velero-io/velero)          | 2022-11-29 | Go         | 2026-12-04   |
+|  9 | [jaeger](https://github.com/jaegertracing/jaeger)      | 2022-11-29 | Go         | 2026-12-04   |
+| 10 | [serving](https://github.com/knative/serving)          | 2022-11-29 | Go         | 2026-12-04   |
 
 <!--END_SECTION:my_github-->
