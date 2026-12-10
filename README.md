@@ -43,17 +43,17 @@
 | sum |      |           |           |       0 |
 
 ## The repos I stared (random 10)
-| ID |                              REPO                               | STAREDDATE |  LAUGUAGE  | LATESTUPDATE |
-|----|-----------------------------------------------------------------|------------|------------|--------------|
-|  1 | [cloudtty](https://github.com/cloudtty/cloudtty)                | 2022-11-29 | Go         | 2026-12-07   |
-|  2 | [serving](https://github.com/knative/serving)                   | 2022-11-29 | Go         | 2026-12-05   |
-|  3 | [istio](https://github.com/istio/istio)                         | 2022-11-29 | Go         | 2026-12-09   |
-|  4 | [clusterpedia](https://github.com/clusterpedia-io/clusterpedia) | 2022-11-29 | Go         | 2026-12-05   |
-|  5 | [envoy](https://github.com/envoyproxy/envoy)                    | 2022-11-29 | C++        | 2026-12-09   |
-|  6 | [etcd](https://github.com/etcd-io/etcd)                         | 2022-11-29 | Go         | 2026-12-09   |
-|  7 | [jaeger](https://github.com/jaegertracing/jaeger)               | 2022-11-29 | Go         | 2026-12-09   |
-|  8 | [sandbox](https://github.com/cncf/sandbox)                      | 2022-11-29 | JavaScript | 2026-12-05   |
-|  9 | [kubernetes](https://github.com/kubernetes/kubernetes)          | 2022-11-29 | Go         | 2026-12-09   |
-| 10 | [kubeedge](https://github.com/kubeedge/kubeedge)                | 2022-11-29 | Go         | 2026-12-09   |
+| ID |                          REPO                          | STAREDDATE |  LAUGUAGE  | LATESTUPDATE |
+|----|--------------------------------------------------------|------------|------------|--------------|
+|  1 | [containerd](https://github.com/containerd/containerd) | 2022-11-29 | Go         | 2026-12-10   |
+|  2 | [landscape](https://github.com/cncf/landscape)         | 2022-11-29 | md         | 2026-12-10   |
+|  3 | [jaeger](https://github.com/jaegertracing/jaeger)      | 2022-11-29 | Go         | 2026-12-10   |
+|  4 | [tag-security](https://github.com/cncf/tag-security)   | 2022-11-29 | HTML       | 2026-12-07   |
+|  5 | [sandbox](https://github.com/cncf/sandbox)             | 2022-11-29 | JavaScript | 2026-12-05   |
+|  6 | [istio](https://github.com/istio/istio)                | 2022-11-29 | Go         | 2026-12-10   |
+|  7 | [helm](https://github.com/helm/helm)                   | 2022-11-29 | Go         | 2026-12-10   |
+|  8 | [harbor](https://github.com/goharbor/harbor)           | 2022-11-29 | Go         | 2026-12-10   |
+|  9 | [cilium](https://github.com/cilium/cilium)             | 2022-11-29 | Go         | 2026-12-10   |
+| 10 | [kubernetes](https://github.com/kubernetes/kubernetes) | 2022-11-29 | Go         | 2026-12-10   |
 
 <!--END_SECTION:my_github-->
