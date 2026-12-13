@@ -43,17 +43,17 @@
 | sum |      |           |           |       0 |
 
 ## The repos I stared (random 10)
-| ID |                              REPO                               | STAREDDATE | LAUGUAGE | LATESTUPDATE |
-|----|-----------------------------------------------------------------|------------|----------|--------------|
-|  1 | [jaeger](https://github.com/jaegertracing/jaeger)               | 2022-11-29 | Go       | 2026-12-12   |
-|  2 | [serving](https://github.com/knative/serving)                   | 2022-11-29 | Go       | 2026-12-05   |
-|  3 | [containerd](https://github.com/containerd/containerd)          | 2022-11-29 | Go       | 2026-12-12   |
-|  4 | [harbor](https://github.com/goharbor/harbor)                    | 2022-11-29 | Go       | 2026-12-12   |
-|  5 | [velero](https://github.com/velero-io/velero)                   | 2022-11-29 | Go       | 2026-12-11   |
-|  6 | [etcd](https://github.com/etcd-io/etcd)                         | 2022-11-29 | Go       | 2026-12-12   |
-|  7 | [clusterpedia](https://github.com/clusterpedia-io/clusterpedia) | 2022-11-29 | Go       | 2026-12-05   |
-|  8 | [envoy](https://github.com/envoyproxy/envoy)                    | 2022-11-29 | C++      | 2026-12-12   |
-|  9 | [prometheus](https://github.com/prometheus/prometheus)          | 2022-11-29 | Go       | 2026-12-12   |
-| 10 | [cloudtty](https://github.com/cloudtty/cloudtty)                | 2022-11-29 | Go       | 2026-12-07   |
+| ID |                              REPO                               | STAREDDATE |  LAUGUAGE  | LATESTUPDATE |
+|----|-----------------------------------------------------------------|------------|------------|--------------|
+|  1 | [landscape](https://github.com/cncf/landscape)                  | 2022-11-29 | md         | 2026-12-13   |
+|  2 | [linux](https://github.com/torvalds/linux)                      | 2022-11-29 | C          | 2026-12-13   |
+|  3 | [cilium](https://github.com/cilium/cilium)                      | 2022-11-29 | Go         | 2026-12-13   |
+|  4 | [cloudtty](https://github.com/cloudtty/cloudtty)                | 2022-11-29 | Go         | 2026-12-07   |
+|  5 | [clusterpedia](https://github.com/clusterpedia-io/clusterpedia) | 2022-11-29 | Go         | 2026-12-05   |
+|  6 | [kubernetes](https://github.com/kubernetes/kubernetes)          | 2022-11-29 | Go         | 2026-12-13   |
+|  7 | [jaeger](https://github.com/jaegertracing/jaeger)               | 2022-11-29 | Go         | 2026-12-13   |
+|  8 | [prometheus](https://github.com/prometheus/prometheus)          | 2022-11-29 | Go         | 2026-12-13   |
+|  9 | [sandbox](https://github.com/cncf/sandbox)                      | 2022-11-29 | JavaScript | 2026-12-05   |
+| 10 | [containerd](https://github.com/containerd/containerd)          | 2022-11-29 | Go         | 2026-12-13   |
 
 <!--END_SECTION:my_github-->
