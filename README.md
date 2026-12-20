@@ -43,17 +43,17 @@
 | sum |      |           |           |       0 |
 
 ## The repos I stared (random 10)
-| ID |                          REPO                          | STAREDDATE | LAUGUAGE | LATESTUPDATE |
-|----|--------------------------------------------------------|------------|----------|--------------|
-|  1 | [kubernetes](https://github.com/kubernetes/kubernetes) | 2022-11-29 | Go       | 2026-12-19   |
-|  2 | [etcd](https://github.com/etcd-io/etcd)                | 2022-11-29 | Go       | 2026-12-18   |
-|  3 | [landscape](https://github.com/cncf/landscape)         | 2022-11-29 | md       | 2026-12-17   |
-|  4 | [serving](https://github.com/knative/serving)          | 2022-11-29 | Go       | 2026-12-16   |
-|  5 | [containerd](https://github.com/containerd/containerd) | 2022-11-29 | Go       | 2026-12-19   |
-|  6 | [linux](https://github.com/torvalds/linux)             | 2022-11-29 | C        | 2026-12-19   |
-|  7 | [harbor](https://github.com/goharbor/harbor)           | 2022-11-29 | Go       | 2026-12-19   |
-|  8 | [istio](https://github.com/istio/istio)                | 2022-11-29 | Go       | 2026-12-19   |
-|  9 | [cilium](https://github.com/cilium/cilium)             | 2022-11-29 | Go       | 2026-12-19   |
-| 10 | [envoy](https://github.com/envoyproxy/envoy)           | 2022-11-29 | C++      | 2026-12-19   |
+| ID |                              REPO                               | STAREDDATE |  LAUGUAGE  | LATESTUPDATE |
+|----|-----------------------------------------------------------------|------------|------------|--------------|
+|  1 | [serving](https://github.com/knative/serving)                   | 2022-11-29 | Go         | 2026-12-16   |
+|  2 | [envoy](https://github.com/envoyproxy/envoy)                    | 2022-11-29 | C++        | 2026-12-20   |
+|  3 | [sandbox](https://github.com/cncf/sandbox)                      | 2022-11-29 | JavaScript | 2026-12-18   |
+|  4 | [clusterpedia](https://github.com/clusterpedia-io/clusterpedia) | 2022-11-29 | Go         | 2026-12-18   |
+|  5 | [velero](https://github.com/velero-io/velero)                   | 2022-11-29 | Go         | 2026-12-17   |
+|  6 | [cloudtty](https://github.com/cloudtty/cloudtty)                | 2022-11-29 | Go         | 2026-12-07   |
+|  7 | [helm](https://github.com/helm/helm)                            | 2022-11-29 | Go         | 2026-12-20   |
+|  8 | [landscape](https://github.com/cncf/landscape)                  | 2022-11-29 | md         | 2026-12-19   |
+|  9 | [cilium](https://github.com/cilium/cilium)                      | 2022-11-29 | Go         | 2026-12-19   |
+| 10 | [kubernetes](https://github.com/kubernetes/kubernetes)          | 2022-11-29 | Go         | 2026-12-20   |
 
 <!--END_SECTION:my_github-->
