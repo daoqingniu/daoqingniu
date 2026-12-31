@@ -6,29 +6,28 @@
 
 <!--START_SECTION:github_repos-->
 ### The intersted repos
-| ID |                              REPO                               | STARS  | UPDATEDAT  | CREATEDAT  | FORKSCOUNT |                                                                                           DESCRIPTIONS                                                                                           |
-|----|-----------------------------------------------------------------|--------|------------|------------|------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|  1 | [linux](https://github.com/torvalds/linux)                      | 258428 | 2026-12-30 | 2011-09-04 |      66977 | Linux kernel source tree                                                                                                                                                                         |
-|  2 | [kubernetes](https://github.com/kubernetes/kubernetes)          | 128036 | 2026-12-30 | 2014-06-06 |      44653 | Production-Grade Container Scheduling and Management                                                                                                                                             |
-|  3 | [moby](https://github.com/moby/moby)                            |  72558 | 2026-12-30 | 2013-01-18 |      19188 | The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems                                                                                       |
-|  4 | [prometheus](https://github.com/prometheus/prometheus)          |  68542 | 2026-12-30 | 2012-11-24 |      11239 | The Prometheus monitoring system and time series database.                                                                                                                                       |
-|  5 | [etcd](https://github.com/etcd-io/etcd)                         |  52904 | 2026-12-30 | 2013-07-06 |      10713 | Distributed reliable key-value store for the most critical data of a distributed system                                                                                                          |
-|  6 | [istio](https://github.com/istio/istio)                         |  38641 | 2026-12-30 | 2016-11-18 |       8526 | Connect, secure, control, and observe services.                                                                                                                                                  |
-|  7 | [helm](https://github.com/helm/helm)                            |  30830 | 2026-12-30 | 2015-10-06 |       8028 | The Kubernetes Package Manager                                                                                                                                                                   |
-|  8 | [harbor](https://github.com/goharbor/harbor)                    |  30279 | 2026-12-30 | 2016-01-28 |       5531 | Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing. |
-|  9 | [envoy](https://github.com/envoyproxy/envoy)                    |  29479 | 2026-12-30 | 2016-08-08 |       5843 | Cloud-native high-performance edge/middle/service proxy                                                                                                                                          |
-| 10 | [cilium](https://github.com/cilium/cilium)                      |  26096 | 2026-12-30 | 2015-12-16 |       4340 | eBPF-based Networking, Security, and Observability                                                                                                                                               |
-| 11 | [containerd](https://github.com/containerd/containerd)          |  21654 | 2026-12-30 | 2015-11-13 |       4318 | An open and reliable container runtime                                                                                                                                                           |
-| 12 | [velero](https://github.com/velero-io/velero)                   |  10426 | 2026-12-30 | 2017-08-02 |       1682 | Backup and migrate Kubernetes applications and their persistent volumes                                                                                                                          |
-| 13 | [calico](https://github.com/projectcalico/calico)               |   7472 | 2026-12-30 | 2016-07-21 |       1649 | Cloud native networking and network security                                                                                                                                                     |
-| 14 | [serving](https://github.com/knative/serving)                   |   6139 | 2026-12-28 | 2018-01-24 |       1265 | Kubernetes-based, scale-to-zero, request-driven compute                                                                                                                                          |
-| 15 | [clusterpedia](https://github.com/clusterpedia-io/clusterpedia) |    887 | 2026-12-18 | 2021-10-08 |        134 | The Encyclopedia of Kubernetes clusters                                                                                                                                                          |
-| 16 | [cloudtty](https://github.com/cloudtty/cloudtty)                |    663 | 2026-12-07 | 2022-04-28 |         93 | A Friendly Kubernetes CloudShell (Web Terminal) !                                                                                                                                                |
+| ID |                              REPO                               | STARS | UPDATEDAT  | CREATEDAT  | FORKSCOUNT |                        DESCRIPTIONS                        |
+|----|-----------------------------------------------------------------|-------|------------|------------|------------|------------------------------------------------------------|
+|  1 | [prometheus](https://github.com/prometheus/prometheus)          | 68575 | 2026-12-31 | 2012-11-24 |      11247 | The Prometheus monitoring system and time series database. |
+|  2 | [envoy](https://github.com/envoyproxy/envoy)                    | 29484 | 2026-12-31 | 2016-08-08 |       5845 | Cloud-native high-performance edge/middle/service proxy    |
+|  3 | [cilium](https://github.com/cilium/cilium)                      | 26101 | 2026-12-31 | 2015-12-16 |       4345 | eBPF-based Networking, Security, and Observability         |
+|  4 | [calico](https://github.com/projectcalico/calico)               |  7472 | 2026-12-31 | 2016-07-21 |       1649 | Cloud native networking and network security               |
+|  5 | [serving](https://github.com/knative/serving)                   |  6139 | 2026-12-28 | 2018-01-24 |       1267 | Kubernetes-based, scale-to-zero, request-driven compute    |
+|  6 | [clusterpedia](https://github.com/clusterpedia-io/clusterpedia) |   887 | 2026-12-18 | 2021-10-08 |        134 | The Encyclopedia of Kubernetes clusters                    |
 
 
 
 #### Skipped repos
-<!--END_SECTION:github_repos-->
+helm/helm
+vmware-tanzu/velero
+containerd/containerd
+cloudtty/cloudtty
+goharbor/harbor
+kubernetes/kubernetes
+istio/istio
+moby/moby
+etcd-io/etcd
+torvalds/linux<!--END_SECTION:github_repos-->
 
 <!--START_SECTION:my_github-->
 ## The repos I created
